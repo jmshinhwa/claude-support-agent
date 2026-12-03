@@ -1,0 +1,5 @@
+{"_note": "EXAMPLE data - made-up orders for the made-up shop Larkspur Tea Co.",
+ "A1001": {"status": "shipped", "shipped_on": "2026-11-27", "carrier": "USPS", "items": ["Green Sencha tin x2"], "country": "US"},
+ "A1002": {"status": "packing", "shipped_on": null, "carrier": null, "items": ["Monthly Tea Box"], "country": "CA"},
+ "A1003": {"status": "delivered", "shipped_on": "2026-11-18", "carrier": "Royal Mail", "items": ["Rooibos Vanilla tin"], "country": "GB"},
+ "A1004": {"status": "cancelled", "shipped_on": null, "carrier": null, "items": ["Gift card $50"], "country": "US"}}
